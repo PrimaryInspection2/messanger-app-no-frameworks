@@ -7,6 +7,7 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | Term | Definition |
 | --- | --- |
 | Chat | A conversation in which participants can exchange messages. A chat is either a direct chat or a group chat. |
+| Chat list | The list on the home page where users can see and select their chats and channel subscriptions. |
 | Direct chat | A private chat between exactly two participants. Both can read and send messages. |
 | Group chat | A chat with two or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
@@ -22,9 +23,8 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | --- | --- |
 | User | A person with a registered account in the messenger. |
 | Account | The identity the system creates when a person registers. |
-| User profile | The view where a user can see their account information, contacts, chats, and channel subscriptions. |
+| User profile | The view where a user can see their account information, chats, and channel subscriptions. |
 | Username | The name that can be used to find a user, written as `@username`. |
-| Contact | A user in another user's contact list. |
 | Registration | The process by which a person creates an account in the messenger. |
 | Authentication | Establishing the identity of a user. |
 | Authorization | Checking whether a user is allowed to perform an action. |
