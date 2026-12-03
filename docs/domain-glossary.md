@@ -8,11 +8,11 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | --- | --- |
 | Chat | A conversation in which participants can exchange messages. A chat is either a direct chat or a group chat. |
 | Chat list | The list on the home page where users can see and select their chats and channel subscriptions. |
-| Direct chat | A private chat between exactly two participants. Both can read and send messages. |
-| Group chat | A chat with two or more participants. Participants can read and send messages. |
+| Direct chat | A private chat between exactly two participants. Each pair can have at most one direct chat. Both can read and send messages. |
+| Group chat | A chat with one or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
 | Chat participant | A user who takes part in a direct chat or group chat. |
-| Group chat administrator | A proposed role for managing a group chat. Role assignment and delegation are open questions. |
+| Group chat administrator | A participant appointed by the group chat creator who can add participants to that group chat. |
 | Channel administrator | A user who can create and administer a channel. The relationship between administrator and publisher permissions is open. |
 | Channel publisher | A user with permission to publish messages in a channel. |
 | Channel subscriber | A user who subscribes to a channel and can read its messages. Publishing requires separate permission. |

@@ -1,0 +1,60 @@
+# Context and scope
+
+## Purpose
+
+This is a Java pet project to design and build a text messenger. I am using it to develop the breadth and technical depth expected of a Principal Software Engineer.
+
+## Learning goals
+
+- Learn how to design the architecture of a distributed system, including how to define service boundaries and design individual services.
+- Learn how different approaches to asynchronous programming and concurrency work in Java and when to use them.
+- Understand how the technologies work under the hood.
+- Learn more about databases and observability.
+- Learn how to solve problems that arise under high load.
+
+I will refine these goals as I learn more about the domain and the requirements.
+
+## Scope
+
+Build a messenger and make design decisions as if it will serve many users under high load.
+
+The messenger has two implementation stages. Stage 1 covers basic text messaging. Stage 2 adds channels and extends what users can do with chats and messages.
+
+### Stage 1 — Basic messaging
+
+- **Account access.** Register and log in automatically, log in to an existing account, and log out. Show an error if registration or login fails. Users can view their account information in their profile. [Account access](domain/account-access.md)
+- **Authentication and authorization.** Verify the user's identity at login and require sign-in to access the chat list. Only chat participants can read and send messages in a chat. Check whether a user is allowed to add participants before making any change.
+- **Chat list.** Open the home page after registration or login. Show an empty chat list for a new account and offer **Start a chat**. Users can select an existing direct or group chat from the list.
+- **User search.** Search only by exact `@username` match.
+- **Direct chat.** Find another user and show a message when there is no match. The first successful text message creates a direct chat with exactly two participants. The chat appears in the recipient's chat list, where they can open it and reply. [Direct chat](domain/direct-chat.md)
+- **Group chat.** Create a group chat with the creator as its only participant. Only the creator can add participants. The chat appears in each added participant's chat list. [Group chat](domain/group-chat.md)
+- **Text messages.** Send and receive text messages in direct and group chats. Show the message as sent when the system confirms acceptance. Show a send error when failure is confirmed and let the sender retry. While the outcome is unknown, show no separate sending status.
+- **Delivery and order.** Make accepted messages available to recipients, including those who return after being offline. Display messages in chronological order and preserve the order of messages from the same sender. [Quality requirements](quality-requirements.md)
+
+### Stage 2 — Channels and chat features
+
+- Create and open channels. A channel starts without subscribers, and the creator can invite users later. Channel publishers can publish messages, and subscribers can read them. [Channel](domain/channel.md)
+- Change your username.
+- Find users by phone number, full name, or part of a name. Search by email is another option to consider.
+- Start a chat with yourself.
+- Leave a group chat.
+- Let the group chat creator assign the group chat administrator role to a participant. An administrator can add participants to that group chat.
+- Send images. Other file attachments remain optional.
+- Delete individual messages.
+- Hide a chat from your chat list and clear chat history. Whether the user clears history when hiding a chat is open.
+
+## Out of scope
+
+- Full production readiness and operating the messenger as a public application.
+- Voice and video calls.
+
+## Technical constraints
+
+- Use the latest stable Java release when implementation starts. Use Maven for builds.
+- See [architecture constraints](adr/0000-architecture-constraints.md) for the service structure and framework choices.
+
+## Development approach
+
+Build the system in iterations. Early versions can use simpler implementations and temporary substitutes. Add capabilities and improve the design as the project grows and new problems come up.
+
+Start with the business domain, use cases, and requirements. Use them to decide how to divide the system into services and which technologies and libraries to use.

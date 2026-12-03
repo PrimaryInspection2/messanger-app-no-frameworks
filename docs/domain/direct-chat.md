@@ -1,5 +1,9 @@
 # Direct chat
 
+## Business rules
+
+A pair of users can have at most one direct chat. Either user can send more messages in that same chat.
+
 ## Starting a direct chat
 
 The user is logged in and has no chats yet, as happens right after registration. The home page shows an empty chat list and offers **Start a chat**.
@@ -14,7 +18,7 @@ flowchart TD
     send -->|Success| created["Direct chat created"]
 ```
 
-Search uses an exact match on `@username`. If no user matches, the system shows a message that the user was not found. If a match is found, the sender can write a message. The direct chat is created when the first message is sent successfully.
+Search uses an exact match on `@username`. If no user matches, the system shows a message that the user was not found. If a match is found, the sender can write a message without prior approval from the recipient. The direct chat is created when the first message is sent successfully.
 
 ## Receiving the first message
 
@@ -40,19 +44,32 @@ flowchart TD
 
 ## Sending a message
 
+### Message validation
+
+A text message must contain 1 to 2048 characters. If the message is empty or exceeds 2048 characters, the sender sees a validation error and the message is not sent.
+
+### Send and delivery results
+
 ```mermaid
 flowchart TD
-    send["Send message"] --> result{"Send result"}
+    send["Send message"] --> valid{"Valid message?"}
+    valid -->|No| invalid["Show validation error"]
+    valid -->|Yes| result{"Send result"}
     result -->|Accepted| accepted["Message accepted"]
     result -->|Failed| failed["Message not sent"]
     result -->|Unconfirmed| awaiting["Awaiting confirmation"]
     awaiting -->|Result received| result
-    accepted --> sentNotice["Sender sees it as sent"]
     failed --> failedNotice["Sender sees an error"]
     failedNotice -->|Optional| retry["Retry sending"]
     retry --> send
+    accepted --> sentNotice["Sender sees it as sent"]
+    sentNotice --> delivery{"Delivery result"}
+    delivery -->|Available| delivered["Sender sees it as delivered"]
+    delivery -->|Failed| deliveryError["Show delivery error"]
 ```
 
-- **Accepted.** Once the system confirms acceptance, the sender sees the message as sent. The recipient sees the message in chronological order in the chat history. If the recipient is offline, they can read it when they return.
-- **Failed.** When the system confirms the message was not accepted, the sender sees that it was not sent and can retry the same message.
-- **Awaiting confirmation.** Until the outcome is known, the system shows neither success nor failure. There is no separate progress indicator.
+- **Sent.** The system has validated and accepted the message. The sender sees that it was sent.
+- **Delivered.** The message is available in the recipient's chat history, even if they are offline. The sender sees that it was delivered. The recipient can read it when they return. The chat history shows messages in chronological order.
+- **Sending failed.** If the system confirms that it did not accept a valid message, the sender sees a send error and can retry the same message.
+- **Delivery failed.** If the system accepted the message but confirms that it could not make it available to the recipient, the sender sees a delivery error.
+- **Awaiting confirmation.** While the send result is unknown, the sender sees neither success nor failure. While the delivery result is unknown, the message still shows as sent. There is no separate progress indicator.
