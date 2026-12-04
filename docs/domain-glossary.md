@@ -1,6 +1,6 @@
 # Domain Glossary
 
-Use these terms in requirements, ADRs, diagrams, and code that expresses domain concepts. When a new entity, role, or workflow is agreed, add its definition here and use the same term in the related documents.
+Use these terms in project discussions, requirements, ADRs, diagrams, and code that expresses domain concepts. Add recurring terms once their meaning is agreed.
 
 ## Conversations
 
@@ -8,10 +8,12 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | --- | --- |
 | Chat | A conversation in which participants can exchange messages. A chat is either a direct chat or a group chat. |
 | Chat list | The list on the home page where users can see and select their chats and channel subscriptions. |
+| Chat list projection | The local read model used by `messenger-bff` to show a user's chat list. It is built from chat updates and the account data needed for display. |
 | Direct chat | A private chat between exactly two participants. Each pair can have at most one direct chat. Both can read and send messages. |
-| Group chat | A chat with one or more participants. Participants can read and send messages. |
+| Group chat | A named chat with one or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
 | Chat participant | A user who takes part in a direct chat or group chat. |
+| Group chat creator | The user who creates a group chat and is its first participant. |
 | Group chat administrator | A participant appointed by the group chat creator who can add participants to that group chat. |
 | Channel administrator | A user who can create and administer a channel. The relationship between administrator and publisher permissions is open. |
 | Channel publisher | A user with permission to publish messages in a channel. |
@@ -23,6 +25,7 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | --- | --- |
 | User | A person with a registered account in the messenger. |
 | Account | The identity the system creates when a person registers. |
+| Home page | The page that opens after registration or login and shows the user's chat list. |
 | User profile | The view where a user can see their account information, chats, and channel subscriptions. |
 | Username | The name that can be used to find a user, written as `@username`. |
 | Registration | The process by which a person creates an account in the messenger. |
@@ -34,9 +37,13 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | Term | Definition |
 | --- | --- |
 | Message | An item sent in a chat or published in a channel. |
-| Sender | The chat participant who sends a message. |
-| Recipient | The chat participant to whom a message is sent. |
+| Sender | A user who sends a message, including the first message that starts a direct chat. |
+| Recipient | A user to whom a message is sent. |
 | Accepted message | A message the system has taken responsibility for preserving and delivering. |
 | Message delivery | Making a message available to the recipient in the chat. |
+| Delivered | The delivery status shown when the message is available in the recipient's chat history. |
+| Not delivered | The delivery status shown after a confirmed failure during validation, sending, or delivery. |
+| Retry sending | The action that lets the sender try sending the same message again after a confirmed Not delivered result. |
+| Idempotency | A delivered message appears once in chat history, even if it is processed or retried more than once. |
 | Chat history | The messages in a chat that its participants can view when they open or return to it. |
 | Start a direct chat | Send the first message to a user. The system creates the direct chat for both participants. |

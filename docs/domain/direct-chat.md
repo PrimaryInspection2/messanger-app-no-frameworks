@@ -20,7 +20,7 @@ flowchart TD
     send -->|Success| created["Direct chat created"]
 ```
 
-Search uses an exact match on `@username`. If no user matches, the system shows a message that the user was not found. If a match is found and a direct chat already exists with that user, it opens with its saved history. Otherwise, the sender can write a message without prior approval from the recipient. The direct chat is created when the first message is sent successfully.
+Search uses an exact match on `@username`. If no user matches, the system shows **User not found**. If a match is found and a direct chat already exists with that user, it opens with its saved history. Otherwise, the sender can write a message without prior approval from the recipient. The direct chat is created when the first message is sent successfully.
 
 ## Receiving the first message
 

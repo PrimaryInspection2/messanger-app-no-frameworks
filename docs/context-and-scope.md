@@ -23,7 +23,7 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 ### Stage 1 — Basic messaging
 
 - **Account access.** Register and log in automatically, log in to an existing account, and log out. Show an error if registration or login fails. Users can view their account information in their profile. [Account access](domain/account-access.md)
-- **Authentication and authorization.** Verify the user's identity at login and require sign-in to access the chat list. Only chat participants can read and send messages in a chat. Check whether a user is allowed to add participants before making any change.
+- **Authentication and authorization.** Verify the user's identity at login and require users to log in to access the chat list. Only chat participants can read and send messages in a chat. Check whether a user is allowed to add participants before making any change.
 - **Chat list.** Open the home page after registration or login. Show an empty chat list for a new account and offer **Start a chat**. Users can select an existing direct or group chat from the list.
 - **User search.** Search only by exact `@username` match.
 - **Direct chat.** Find another user and show a message when there is no match. The first successful text message creates a direct chat with exactly two participants. The chat appears in the recipient's chat list, where they can open it and reply. [Direct chat](domain/direct-chat.md)
