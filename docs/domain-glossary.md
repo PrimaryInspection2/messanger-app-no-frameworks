@@ -36,7 +36,7 @@ Use these terms in requirements, ADRs, diagrams, and code that expresses domain 
 | Message | An item sent in a chat or published in a channel. |
 | Sender | The chat participant who sends a message. |
 | Recipient | The chat participant to whom a message is sent. |
-| Accepted message | A message the system has taken responsibility for preserving and delivering. The sender sees it as sent after the system confirms acceptance. |
+| Accepted message | A message the system has taken responsibility for preserving and delivering. |
 | Message delivery | Making a message available to the recipient in the chat. |
 | Chat history | The messages in a chat that its participants can view when they open or return to it. |
 | Start a direct chat | Send the first message to a user. The system creates the direct chat for both participants. |

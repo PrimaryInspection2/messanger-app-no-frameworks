@@ -27,5 +27,6 @@ Access rules, message order, and behavior for offline recipients are defined in 
 ## Open questions
 
 - What percentage of messages must meet the one-second target, and how will monthly availability be measured?
-- How should the chat order nearly simultaneous messages from different participants, and what should happen when a sender retries?
+- How should the chat order nearly simultaneous messages from different participants?
+- How will the system prevent retries from creating duplicate entries in chat history?
 - Which failures beyond a service restart are covered by the recovery guarantee?

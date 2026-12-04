@@ -35,22 +35,19 @@ flowchart TD
 
 ## Sending a message
 
+- **Delivered.** The message is available in the group chat history for the other participants. An offline participant can read it after returning.
+- **Not delivered.** The sender sees the same result whether validation, sending, or delivery fails. The sender can choose **Retry sending** only after this result is confirmed.
+- While the result is unknown, the sender sees no delivery status and cannot retry. If the sender loses their connection to the service, they see the current delivery result when they reconnect, once the service has confirmed it.
+- **Idempotency.** A delivered message appears only once in the chat history, even if it is processed more than once or the sender retries it.
+
 ```mermaid
 flowchart TD
-    groupSend["Send message"] --> groupResult{"Send result"}
-    groupResult -->|Accepted| groupAccepted["Message accepted"]
-    groupResult -->|Failed| groupFailed["Message not sent"]
-    groupResult -->|Unconfirmed| groupAwaiting["Awaiting confirmation"]
-    groupAwaiting -->|Result received| groupResult
-    groupAccepted --> groupSentNotice["Sender sees it as sent"]
-    groupFailed --> groupFailedNotice["Sender sees an error"]
-    groupFailedNotice -->|Optional| groupRetry["Retry sending"]
+    groupSend["Send message"] --> groupResult{"Delivery result"}
+    groupResult -->|Success| groupDelivered["Delivered"]
+    groupResult -->|Failure| groupNotDelivered["Not delivered"]
+    groupNotDelivered -->|Optional| groupRetry["Retry sending"]
     groupRetry --> groupSend
 ```
-
-- **Accepted.** Once the system confirms acceptance, the sender sees the message as sent. It becomes available to the other chat participants. Those who are offline can read it when they return.
-- **Failed.** When the system confirms the message was not accepted, the sender sees that it was not sent and can retry the same message.
-- **Awaiting confirmation.** Until the outcome is known, the system shows neither success nor failure. There is no separate progress indicator.
 
 ## Adding a participant
 
