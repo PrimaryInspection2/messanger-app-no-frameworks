@@ -19,4 +19,4 @@ The home page must show a new direct chat for both participants. We considered k
 
 ## Consequences
 
-Chats and Messaging keeps direct chat creation, membership, and message rules together. `messenger-bff` serves the list from its local chat list projection. What the sender sees during a refresh before the projection catches up remains open. See [Domain contexts](../architecture/domain-contexts.md) and the [open question about chat list freshness](../architecture/initial-interactions.md#open-question).
+Chats and Messaging keeps direct chat creation, membership, and message rules together. `messenger-bff` serves the list from its local chat list projection. For a first direct message, the sender sees Delivered once the message is available in history and the chat is listed for both participants. What a refresh shows before confirmation remains open. See the [interaction sketches](../architecture/initial-interactions.md#open-question) and the separate [history decision](0002-reading-chat-history.md).

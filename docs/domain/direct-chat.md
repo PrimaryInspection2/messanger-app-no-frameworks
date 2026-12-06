@@ -16,11 +16,14 @@ flowchart TD
     search -->|No match| notFound["User not found"]
     found --> existing{"Direct chat exists?"}
     existing -->|Yes| opened["Chat opened"]
-    existing -->|No| send["Send first message"]
+    existing -->|No| preview["Open chat preview"]
+    preview --> send["Send first message"]
     send -->|Success| created["Direct chat created"]
 ```
 
 Search uses an exact match on `@username`. If no user matches, the system shows **User not found**. If a match is found and a direct chat already exists with that user, it opens with its saved history. Otherwise, the sender can write a message without prior approval from the recipient. The direct chat is created when the first message is sent successfully.
+
+Closing the preview before sending leaves both chat lists unchanged.
 
 ## Receiving the first message
 
@@ -49,7 +52,7 @@ flowchart TD
 - **Validation.** A text message can contain up to 2048 characters and must contain text other than whitespace. The system rejects an empty message, a message containing only whitespace, or a message longer than 2048 characters.
 - **Delivered.** The message is available in the recipient's chat history, in chronological order. An offline recipient can read it after returning.
 - **Not delivered.** The sender sees the same result whether validation, sending, or delivery fails. The sender can choose **Retry sending** only after this result is confirmed.
-- While the result is unknown, the sender sees no delivery status and cannot retry. If the sender loses their connection to the service, they see the current delivery result when they reconnect, once the service has confirmed it.
+- The sender sees the outgoing message with a spinner while waiting for confirmation. One check mark shows **Delivered**. For the first message, it appears once the message is available in history and the chat is listed for both participants. After reconnecting, the sender sees the confirmed result when it is available.
 - **Idempotency.** A delivered message appears only once in the chat history, even if it is processed more than once or the sender retries it.
 
 ```mermaid
@@ -60,3 +63,7 @@ flowchart TD
     directNotDelivered -->|Optional| directRetry["Retry sending"]
     directRetry --> directSend
 ```
+
+## Seen in a direct chat
+
+In Stage 1, two check marks mean **Seen**. One seen position records how far the recipient has viewed the chat. The sender's messages through that position count as seen. The exact action that advances the position is open.

@@ -2,14 +2,15 @@
 
 ## Creating a group chat
 
-The user chooses **Create a group chat** and enters a name. A group chat must have a name. The creator is initially the only participant, and the group chat opens for them.
+The user chooses **Create a group chat** and enters a name. A group chat must have a name. Before creating the chat, the creator selects the initial participants. On confirmation, the system creates the group with the creator and the selected users and opens it for the creator.
 
 ```mermaid
 flowchart TD
     create["Create a group chat"] --> name["Enter group chat name"]
-    name --> created["Group chat created"]
+    name --> select["Select initial participants"]
+    select --> confirm["Confirm creation"]
+    confirm --> created["Group chat created"]
     created --> group_opened["Chat opened"]
-    group_opened -->|Optional| group_add["Add participant"]
 ```
 
 The creator can [add participants](#adding-a-participant) after creating the group chat. The group chat appears in each new participant's chat list, and their current view stays open.

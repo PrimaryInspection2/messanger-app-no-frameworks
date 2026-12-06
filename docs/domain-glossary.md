@@ -13,7 +13,7 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | Group chat | A named chat with one or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
 | Chat participant | A user who takes part in a direct chat or group chat. |
-| Group chat creator | The user who creates a group chat and is its first participant. |
+| Group chat creator | The user who creates a group chat and is one of its participants. |
 | Group chat administrator | A participant appointed by the group chat creator who can add participants to that group chat. |
 | Channel administrator | A user who can create and administer a channel. The relationship between administrator and publisher permissions is open. |
 | Channel publisher | A user with permission to publish messages in a channel. |
@@ -42,6 +42,8 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | Accepted message | A message the system has taken responsibility for preserving and delivering. |
 | Message delivery | Making a message available to the recipient in the chat. |
 | Delivered | The delivery status shown when the message is available in the recipient's chat history. |
+| Seen position | The latest position in a chat that a participant has confirmed viewing. |
+| Seen | In a direct chat, the recipient's seen position covers the message. |
 | Not delivered | The delivery status shown after a confirmed failure during validation, sending, or delivery. |
 | Retry sending | The action that lets the sender try sending the same message again after a confirmed Not delivered result. |
 | Idempotency | A delivered message appears once in chat history, even if it is processed or retried more than once. |

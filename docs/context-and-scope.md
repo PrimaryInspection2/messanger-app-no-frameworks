@@ -27,8 +27,8 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 - **Chat list.** Open the home page after registration or login. Show an empty chat list for a new account and offer **Start a chat**. Users can select an existing direct or group chat from the list.
 - **User search.** Search only by exact `@username` match.
 - **Direct chat.** Find another user and show a message when there is no match. The first successful text message creates a direct chat with exactly two participants. The chat appears in the recipient's chat list, where they can open it and reply. [Direct chat](domain/direct-chat.md)
-- **Group chat.** Create a named group chat with the creator as its only participant. Only the creator can add participants. The chat appears in each added participant's chat list. [Group chat](domain/group-chat.md)
-- **Text messages.** Send and receive text messages in direct and group chats. Show only **Delivered** or **Not delivered** once the delivery result is confirmed. Offer **Retry sending** only after **Not delivered**.
+- **Group chat.** Create a named group chat with the creator and the participants selected before creation. Only the creator can add participants. The chat appears in each added participant's chat list. [Group chat](domain/group-chat.md)
+- **Text messages.** Send and receive text messages in direct and group chats. Show **Delivered** or **Not delivered** once the delivery result is confirmed. Direct chats also show **Seen** when the recipient's seen position covers the message. Offer **Retry sending** only after **Not delivered**.
 - **Delivery and order.** Make accepted messages available to recipients, including those who return after being offline. Display messages in chronological order and preserve the order of messages from the same sender. [Quality requirements](quality-requirements.md)
 
 ### Stage 2 — Channels and chat features
