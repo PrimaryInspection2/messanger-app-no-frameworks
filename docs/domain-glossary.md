@@ -8,7 +8,7 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | --- | --- |
 | Chat | A conversation in which participants can exchange messages. A chat is either a direct chat or a group chat. |
 | Chat list | The list on the home page where users can see and select their chats and channel subscriptions. |
-| Chat list projection | The local read model used by `messenger-bff` to show a user's chat list. It is built from chat updates and the account data needed for display. |
+| Chat list projection | The local read model used by `messenger-bff` to show a user's chat list. It is built from chat and message updates and the account data needed for display. |
 | Direct chat | A private chat between exactly two participants. Each pair can have at most one direct chat. Both can read and send messages. |
 | Group chat | A named chat with one or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
@@ -41,7 +41,7 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | Recipient | A user to whom a message is sent. |
 | Accepted message | A message the system has taken responsibility for preserving and delivering. |
 | Message delivery | Making a message available to the recipient in the chat. |
-| Delivered | The delivery status shown when the message is available in the recipient's chat history. |
+| Delivered | The message has been saved in the recipient's chat history and is available to read. |
 | Seen position | The latest position in a chat that a participant has confirmed viewing. |
 | Seen | In a direct chat, the recipient's seen position covers the message. |
 | Not delivered | The delivery status shown after a confirmed failure during validation, sending, or delivery. |

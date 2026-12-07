@@ -23,7 +23,7 @@ flowchart TD
 
 Search uses an exact match on `@username`. If no user matches, the system shows **User not found**. If a match is found and a direct chat already exists with that user, it opens with its saved history. Otherwise, the sender can write a message without prior approval from the recipient. The direct chat is created when the first message is sent successfully.
 
-Closing the preview before sending leaves both chat lists unchanged.
+The preview exists only in the web client. Closing it before sending leaves both chat lists unchanged.
 
 ## Receiving the first message
 
@@ -38,7 +38,7 @@ flowchart TD
 
 ## Opening an existing direct chat
 
-The user is logged in and has at least one chat. They select a direct chat from the chat list. The chat opens with its history, and the user can write a message. If there are no messages, the history is empty.
+The user selects a direct chat from the chat list. The chat opens with its saved history, and the user can write a reply.
 
 ```mermaid
 flowchart TD
@@ -52,7 +52,7 @@ flowchart TD
 - **Validation.** A text message can contain up to 2048 characters and must contain text other than whitespace. The system rejects an empty message, a message containing only whitespace, or a message longer than 2048 characters.
 - **Delivered.** The message is available in the recipient's chat history, in chronological order. An offline recipient can read it after returning.
 - **Not delivered.** The sender sees the same result whether validation, sending, or delivery fails. The sender can choose **Retry sending** only after this result is confirmed.
-- The sender sees the outgoing message with a spinner while waiting for confirmation. One check mark shows **Delivered**. For the first message, it appears once the message is available in history and the chat is listed for both participants. After reconnecting, the sender sees the confirmed result when it is available.
+- The sender sees a spinner until the delivery result is confirmed. One check mark shows **Delivered** once the system confirms that the message was saved in the recipient's chat history. After confirmation, the sender can return to the home page or refresh the same tab and still see the chat. After reconnecting, the sender sees the confirmed result when it is available.
 - **Idempotency.** A delivered message appears only once in the chat history, even if it is processed more than once or the sender retries it.
 
 ```mermaid

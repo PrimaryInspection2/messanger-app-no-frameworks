@@ -1,6 +1,6 @@
 # Quality requirements
 
-Direct chat is the reference scenario for these proposed targets. Use the workload and targets to compare designs and plan load tests. Revisit them after testing or when a failure reveals a gap.
+Direct chat is the reference scenario for these proposed targets. Use the workload assumptions and targets to compare designs. Revisit them if the expected workload changes or a failure reveals a gap.
 
 ## Workload assumptions
 

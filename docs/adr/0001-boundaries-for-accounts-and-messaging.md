@@ -1,7 +1,6 @@
 # ADR 0001 — Boundaries for accounts and messaging
 
-**Date:** 2026-12-04  
-**Status:** Proposed
+**Date:** 2026-12-04 · **Status:** Proposed
 
 ## Context
 
@@ -9,14 +8,17 @@ The home page must show a new direct chat for both participants. We considered k
 
 ## Decision
 
-- Accounts and Access owns account identity, login, and profile data. Chats and Messaging owns chats, participants, messages, and history.
-- `message-collector-service` publishes chat changes, including direct chat creation. `messenger-bff` consumes these events directly and updates its local chat list projection.
+- **Keep chat ownership in `message-collector-service`.** Chats and Messaging owns chats, participants, messages, and history. Accounts and Access owns account identity, login, and profile data.
+- **Serve the chat list from a local projection in `messenger-bff`.** After creating a direct chat, the collector publishes the change. The BFF uses it to update the list for both participants.
 
 ## Alternatives considered
 
-- **Publish the chat update through `account-service`.** We first considered an asynchronous request from `message-collector-service` to `account-service` after chat creation. `account-service` would update its copy of the user's chat list and publish an event for `messenger-bff`. We chose to publish the chat change from `message-collector-service` because it already owns the chat and knows both participants. This removes the extra service hop and avoids a second copy of chat membership in `account-service`.
-- **Read the list from `message-collector-service` on each home page request.** This would give `messenger-bff` the current list from its owner, with a network call on each read. We chose a local chat list projection. The list can briefly lag behind changes in Chats and Messaging.
+| Alternative | Pros | Cons |
+| --- | --- | --- |
+| **Publish chat list updates through `account-service`** | One service supplies the chat list and account data to the BFF. | Copies chat membership into the account service and adds a service hop to each update. |
+| **Read the chat list from the collector on each home page request** | The BFF reads current membership from its owner. | Every home page request needs a call to the collector. |
 
 ## Consequences
 
-Chats and Messaging keeps direct chat creation, membership, and message rules together. `messenger-bff` serves the list from its local chat list projection. For a first direct message, the sender sees Delivered once the message is available in history and the chat is listed for both participants. What a refresh shows before confirmation remains open. See the [interaction sketches](../architecture/initial-interactions.md#open-question) and the separate [history decision](0002-reading-chat-history.md).
+- **The BFF can serve the list locally.** A newly created chat may briefly be missing while the projection catches up.
+- **Direct chat creation, membership, and message rules stay together.** Delivery confirmation follows the [history and live updates decision](0002-reading-chat-history.md). See the [first direct message flow](../architecture/initial-interactions.md#first-direct-message).

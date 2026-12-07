@@ -1,7 +1,6 @@
 # ADR 0000 — Architecture constraints for the learning project
 
-**Date:** 2026-11-30  
-**Status:** Accepted
+**Date:** 2026-11-30 · **Status:** Accepted
 
 ## Context
 
@@ -9,8 +8,8 @@ This pet project is a way to practice distributed systems design in Java. We cho
 
 ## Decision
 
-- Build the messenger as microservices in one repository. Each service is a standalone project with its own business logic, tests, and build and deployment configuration. Each service can be built, tested, and deployed independently.
-- Exclude Spring and Spring Boot. Avoid comparable application frameworks by default.
+- **Build the messenger as microservices in one repository.** Each service has its own code, tests, and build and deployment configuration. Each service can be built, tested, and deployed independently.
+- **Exclude Spring and Spring Boot.** Avoid comparable application frameworks by default.
 
 ## Alternatives considered
 

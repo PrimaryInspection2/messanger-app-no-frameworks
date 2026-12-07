@@ -1,21 +1,35 @@
-# ADR 0002 — Reading chat history
+# ADR 0002 — Reading chat history and delivering live updates
 
-**Date:** 2026-12-06
-**Status:** Proposed
+**Date:** 2026-12-07 · **Status:** Accepted
 
 ## Context
 
-We first expected the BFF to keep every message it received and serve history locally. That would mean storing and writing every message twice at the application level. Each database could also have its own replicas. With the same encoding and replication settings, a second full history would roughly double the storage for message data. The actual bill depends on retention, indexes, replicas and hosting prices. We cannot estimate it reliably yet. We have an estimate for incoming messages, but we have yet to measure how often users load history.
+The home page needs a chat list with [latest message previews in Stage 2](../context-and-scope.md#stage-2--channels-and-chat-features). Opening a chat needs its saved history. Live connections stay open while the web app is in use, so they can be a separate scaling and release concern from serving pages.
 
 ## Decision
 
-Start by reading chat history from its owner, `message-collector-service`. On opening a chat or loading older messages, `messenger-bff` requests a page of history from it. In an open chat, the BFF can forward the message text from a messaging event over WebSocket. Live delivery needs no extra history read. The home page still uses the [local chat list projection](0001-boundaries-for-accounts-and-messaging.md).
+- **Read chat history through the BFF.** The collector owns history and checks access. The BFF adds the profile data needed to display the page.
+- **Serve the chat list from the [local BFF projection](0001-boundaries-for-accounts-and-messaging.md).** Keep one latest message preview and activity time per chat. The home page reads the current projection.
+- **Keep WebSocket connections in a separate service.** The collector chooses the recipients and publishes projection updates and live notifications independently after saving a message.
+- **Confirm delivery when the message is saved and available in history.** This includes the first message in a direct chat. The sender's client can keep the confirmed chat visible while the projection catches up.
+
+See [Messenger interactions](../architecture/initial-interactions.md) for the diagram and technical flows.
 
 ## Alternatives considered
 
-- **Keep full history in the BFF.** History reads could scale independently. During a collector outage the BFF could serve the history it already has if it can still check access. Every message would need a second write and storage. The copy can lag, miss updates, and need rebuilding. Waiting for the second write before pushing a message also adds delivery time.
-- **Keep recent history in the BFF.** We considered keeping a month locally and reading older pages from the collector. This saves calls for recent pages and limits storage. The BFF still writes every incoming message and must know whether a cached page is complete. A page can contain messages while its latest update is missing.
+| Alternative | Pros | Cons |
+| --- | --- | --- |
+| **Read history directly from the collector** | Saves one service call. | Exposes a public history API. The browser or collector must supply profiles. |
+| **Copy full or recent history to the BFF** | Serves history locally and can isolate some reads from an outage. | Adds writes and storage. Partial copies complicate paging, and all copies still need access checks. |
+| **Read the chat list from the collector** | Returns current previews from the primary store and avoids a separate projection. | Adds home page read load to the collector. Sharding by chat may require cross-shard reads or an index by user. |
+| **Keep WebSockets in the BFF** | Runs fewer services and can apply list changes before pushing them. | Couples connection scaling and releases to page handling and projection updates. |
+| **Confirm the first message after the BFF updates the list** | The new chat is already listed when the confirmation arrives. | A slow projection delays confirmation of a saved message. |
+| **Have the realtime service read domain events** | Reuses the event stream. | The realtime service must interpret events and choose recipients. |
+| **Have a separate handler create notifications** | Moves notification work out of the collector. | Adds a processing step before live delivery. |
+| **Make list reads wait for a chat or projection position** | A caller can request a list that includes a confirmed change. | Reads wait when the projection lags. The caller needs a chat ID or a token. |
 
 ## Consequences
 
-Reading from the collector avoids maintaining a second history. Each history request adds a service call. Read handlers and command workers can scale separately. If both use the same database node, they still compete for its capacity. Read replicas can move history reads off the write node, at the cost of storage and possible lag. If the collector is unavailable, the user may temporarily be unable to open history. Revisit this choice if history must stay readable during that outage or measurements show that history reads limit capacity. See the [quality requirements](../quality-requirements.md).
+- **The home page can show the last known list during a collector outage.** The projection adds events and writes. A reload can briefly show an older preview or omit a new chat while the projection catches up.
+- **History reads use the collector.** This keeps one copy of chat history and adds a service call. During a collector outage, users may be unable to open history.
+- **Live connections scale and deploy independently of the BFF.** This adds a service and connection routing. A slow projection can affect the list while live notifications continue.

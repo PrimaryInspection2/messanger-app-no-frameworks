@@ -33,6 +33,8 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 
 ### Stage 2 — Channels and chat features
 
+- **Online status.** Show whether a user is online.
+- **Chat list.** Show the latest message in each chat that has messages. Move a chat to the top when a new message is saved in it.
 - Create and open channels. A channel starts without subscribers, and the creator can invite users later. Channel publishers can publish messages, and subscribers can read them. [Channel](domain/channel.md)
 - Change your username.
 - Find users by phone number, full name, or part of a name. Search by email is another option to consider.
