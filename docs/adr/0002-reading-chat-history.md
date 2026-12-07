@@ -24,7 +24,7 @@ See [Messenger interactions](../architecture/initial-interactions.md) for the di
 | **Read the chat list from the collector** | Returns current previews from the primary store and avoids a separate projection. | Adds home page read load to the collector. Sharding by chat may require cross-shard reads or an index by user. |
 | **Keep WebSockets in the BFF** | Runs fewer services and can apply list changes before pushing them. | Couples connection scaling and releases to page handling and projection updates. |
 | **Confirm the first message after the BFF updates the list** | The new chat is already listed when the confirmation arrives. | A slow projection delays confirmation of a saved message. |
-| **Have the realtime service read domain events** | Reuses the event stream. | The realtime service must interpret events and choose recipients. |
+| **Have `live-update-service` read domain events** | Reuses the event stream. | The service must interpret events and choose recipients. |
 | **Have a separate handler create notifications** | Moves notification work out of the collector. | Adds a processing step before live delivery. |
 | **Make list reads wait for a chat or projection position** | A caller can request a list that includes a confirmed change. | Reads wait when the projection lags. The caller needs a chat ID or a token. |
 

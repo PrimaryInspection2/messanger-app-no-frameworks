@@ -8,7 +8,7 @@ These components support the [domain contexts](domain-contexts.md) and serve the
 | `message-sender-service` | Receives send requests, performs preliminary validation, and publishes commands for the collector. |
 | `message-collector-service` | Owns chats, participants, and message history. Checks chat access, saves messages, and publishes chat changes and addressed live notifications. |
 | `messenger-bff` | Owns the chat list projection and serves the home page from it. Reads history from the collector and adds local profile data for display. |
-| `realtime-service` | Sends addressed updates from the collector to connected web clients. Authenticates WebSocket connections and tracks them in Redis. |
+| `live-update-service` | Sends addressed updates from the collector to connected web clients. Authenticates WebSocket connections and tracks them in Redis. |
 
 ## System overview
 
