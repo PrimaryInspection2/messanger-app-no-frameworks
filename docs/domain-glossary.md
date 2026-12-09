@@ -49,3 +49,19 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | Idempotency | A delivered message appears once in chat history, even if it is processed or retried more than once. |
 | Chat history | The messages in a chat that its participants can view when they open or return to it. |
 | Start a direct chat | Send the first message to a user. The system creates the direct chat for both participants. |
+
+## Commands, events, and notifications
+
+Use these names in documentation and diagrams. See [Messaging contracts](architecture/messaging-contracts.md) for topics, publishers, and consumers.
+
+| Term | Definition |
+| --- | --- |
+| `SendMessage` | A command to send a text message in a chat or start a direct chat. |
+| `AccountRegistered` | A domain event that a new account was created. |
+| `AccountProfileUpdated` | A domain event that an account's profile data changed. |
+| `DirectChatCreated` | A domain event that a new direct chat was created. |
+| `MessageAddedToHistory` | A domain event that a message was saved in a chat's history. |
+| `DirectChatAvailable` | A live notification that a newly created direct chat is available to the recipient. |
+| `MessageAvailable` | A live notification that a new message is available in an existing chat. |
+| `DeliveryConfirmed` | A live notification that a sent message is available in the recipient's chat history. |
+| `SeenPositionAdvanced` | A live notification that a participant's saved seen position in a direct chat moved forward. |

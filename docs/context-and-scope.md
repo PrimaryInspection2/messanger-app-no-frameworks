@@ -24,7 +24,7 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 
 - **Account access.** Register and log in automatically, log in to an existing account, and log out. Show an error if registration or login fails. Users can view their account information in their profile. [Account access](domain/account-access.md)
 - **Authentication and authorization.** Verify the user's identity at login and require users to log in to access the chat list. Only chat participants can read and send messages in a chat. Check whether a user is allowed to add participants before making any change.
-- **Chat list.** Open the home page after registration or login. Show an empty chat list for a new account and offer **Start a chat**. Users can select an existing direct or group chat from the list.
+- **Chat list.** Open the home page after registration or login. Show an empty chat list for a new account and offer **Start a chat**. Users can select an existing direct or group chat from the list. Show a preview of the latest message in each chat that has messages.
 - **User search.** Search only by exact `@username` match.
 - **Direct chat.** Find another user and show a message when there is no match. The first successful text message creates a direct chat with exactly two participants. The chat appears in the recipient's chat list, where they can open it and reply. [Direct chat](domain/direct-chat.md)
 - **Group chat.** Create a named group chat with the creator and the participants selected before creation. Only the creator can add participants. The chat appears in each added participant's chat list. [Group chat](domain/group-chat.md)
@@ -34,8 +34,8 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 ### Stage 2 — Channels and chat features
 
 - **Online status.** Show whether a user is online.
-- **Chat list.** Show the latest message in each chat that has messages. Move a chat to the top when a new message is saved in it.
-- Create and open channels. A channel starts without subscribers, and the creator can invite users later. Channel publishers can publish messages, and subscribers can read them. [Channel](domain/channel.md)
+- **Chat list.** Move a chat to the top when a new message is saved in it.
+- Create and open channels. A channel starts without subscribers, and the creator can invite users later. Channel publishers can publish messages, and subscribers can read them.
 - Change your username.
 - Find users by phone number, full name, or part of a name. Search by email is another option to consider.
 - Start a chat with yourself.
@@ -53,7 +53,7 @@ The messenger has two implementation stages. Stage 1 covers basic text messaging
 ## Technical constraints
 
 - Use the latest stable Java release when implementation starts. Use Maven for builds.
-- See [architecture constraints](adr/0000-architecture-constraints.md) for the service structure and framework choices.
+- See [architecture constraints](adr/0000-architecture-constraints.md) for the repository and framework choices and [ADR 0002](adr/0002-messenger-components.md) for the service structure.
 
 ## Development approach
 

@@ -1,0 +1,4740 @@
+{
+  "tldrawFileFormatVersion": 1,
+  "schema": {
+    "schemaVersion": 2,
+    "sequences": {
+      "com.tldraw.store": 5,
+      "com.tldraw.asset": 1,
+      "com.tldraw.camera": 1,
+      "com.tldraw.document": 2,
+      "com.tldraw.instance": 26,
+      "com.tldraw.instance_page_state": 5,
+      "com.tldraw.page": 1,
+      "com.tldraw.instance_presence": 6,
+      "com.tldraw.pointer": 1,
+      "com.tldraw.shape": 4,
+      "com.tldraw.user": 1,
+      "com.tldraw.asset.image": 6,
+      "com.tldraw.asset.video": 5,
+      "com.tldraw.asset.bookmark": 2,
+      "com.tldraw.shape.group": 0,
+      "com.tldraw.shape.text": 4,
+      "com.tldraw.shape.bookmark": 4,
+      "com.tldraw.shape.draw": 5,
+      "com.tldraw.shape.geo": 14,
+      "com.tldraw.shape.note": 15,
+      "com.tldraw.shape.line": 5,
+      "com.tldraw.shape.frame": 1,
+      "com.tldraw.shape.arrow": 8,
+      "com.tldraw.shape.highlight": 4,
+      "com.tldraw.shape.embed": 4,
+      "com.tldraw.shape.image": 7,
+      "com.tldraw.shape.video": 6,
+      "com.tldraw.binding.arrow": 1,
+      "com.tldraw.comment-thread": 3,
+      "com.tldraw.comment": 1,
+      "com.tldraw.comment-reaction": 1,
+      "com.tldraw.library": 1,
+      "com.tldraw.library-item": 2,
+      "com.tldraw.library-item-content": 1
+    }
+  },
+  "records": [
+    {
+      "meta": {},
+      "id": "binding:wI0al0DgdgRpjRSW6hPwe",
+      "type": "arrow",
+      "fromId": "shape:message-event-publish",
+      "toId": "shape:message-collector-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.13,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messenger-bff-body",
+      "type": "geo",
+      "props": {
+        "w": 258,
+        "h": 111,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "blue",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messenger-bff",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-cap",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 7.04,
+            "y": 13.97
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 0,
+            "y": 63.5
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 7.04,
+            "y": 113.03
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 22,
+            "y": 127
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a3uqE",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-side-l",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "red",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 0,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:redis",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 1131,
+      "y": 191.004,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:command-consume",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "dashed",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -129,
+          "y": -0.003999999999990678
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aUo9UZ",
+      "typeName": "shape"
+    },
+    {
+      "x": 407,
+      "y": 551,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "asleb",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:_pIMmVC6F_-zdmpRWZ5FM",
+      "type": "arrow",
+      "fromId": "shape:command-consume",
+      "toId": "shape:messaging.commands-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 1236.45,
+      "y": 242,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:collector-storage",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "dotted",
+        "size": "s",
+        "fill": "none",
+        "color": "grey",
+        "labelColor": "grey",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 1.0708346557617006,
+          "y": 92
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b04zUJd",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:D-QsAM_3uyXL6ABu4DRwm",
+      "type": "arrow",
+      "fromId": "shape:notification-publish",
+      "toId": "shape:realtime.notifications-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:qEHA2bCACqB57t-vmCp98",
+      "type": "arrow",
+      "fromId": "shape:account-event-consume",
+      "toId": "shape:messenger-bff-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.8
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-collector-service-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 271,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "message-collector-service",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-collector-service",
+      "index": "a2KSb",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:27jwItbqhtnWIum8Kx1wC",
+      "type": "arrow",
+      "fromId": "shape:notification-consume",
+      "toId": "shape:live-update-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:OtP_RkNyWpGTT8_u4gDHg",
+      "type": "arrow",
+      "fromId": "shape:http-send",
+      "toId": "shape:client-window",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.71,
+          "y": 0
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 1131,
+      "y": 969.5,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:account-event-publish",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -129,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "amvygV",
+      "typeName": "shape"
+    },
+    {
+      "x": 450,
+      "y": 1130,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-subscribe",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "dashed",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "black",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 37,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "draw",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0Q7U9",
+      "typeName": "shape"
+    },
+    {
+      "x": 36,
+      "y": 1077,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-rule",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "grey",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 1380,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0LieX",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-cap",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 7.04,
+            "y": 18.48
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 0,
+            "y": 84
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 7.04,
+            "y": 149.52
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 22,
+            "y": 168
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a3muv",
+      "typeName": "shape"
+    },
+    {
+      "x": 12,
+      "y": 8,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-dot-0",
+      "type": "geo",
+      "props": {
+        "w": 5,
+        "h": 5,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "grey",
+        "labelColor": "black",
+        "fill": "solid",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a3WUP",
+      "typeName": "shape"
+    },
+    {
+      "x": 36,
+      "y": 382,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "a9Nz5",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-top",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:E7Mj1F2fA-4DhGj9xZX2W",
+      "type": "arrow",
+      "fromId": "shape:redis-storage",
+      "toId": "shape:live-update-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.29,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 23,
+      "y": 8,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-dot-1",
+      "type": "geo",
+      "props": {
+        "w": 5,
+        "h": 5,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "grey",
+        "labelColor": "black",
+        "fill": "solid",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a4iFv",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-body",
+      "type": "geo",
+      "parentId": "shape:messaging.commands",
+      "props": {
+        "w": 325,
+        "h": 92,
+        "geo": "rectangle",
+        "dash": "none",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "index": "ZzqUF",
+      "typeName": "shape"
+    },
+    {
+      "x": 14,
+      "y": 25,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:message-collector-service-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Owns chats and history"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Saves messages and publishes"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "events and notifications"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-collector-service",
+      "index": "a3876",
+      "typeName": "shape"
+    },
+    {
+      "x": 34,
+      "y": 8,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-dot-2",
+      "type": "geo",
+      "props": {
+        "w": 5,
+        "h": 5,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "grey",
+        "labelColor": "black",
+        "fill": "solid",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a5z3c",
+      "typeName": "shape"
+    },
+    {
+      "x": 1131,
+      "y": 220.04,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:notification-publish",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -129,
+          "y": 213.96
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aaiSzV",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-top",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:ZLLn7KCVGVQaRL7ucqhSF",
+      "type": "arrow",
+      "fromId": "shape:ws",
+      "toId": "shape:live-update-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-side-r",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "red",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 56,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:redis",
+      "index": "a2cUk",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-body",
+      "type": "geo",
+      "parentId": "shape:accounts.events",
+      "props": {
+        "w": 325,
+        "h": 123,
+        "geo": "rectangle",
+        "dash": "none",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "index": "Zzvdn",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:8flFIWNlT8AjzfT3hVqkp",
+      "type": "arrow",
+      "fromId": "shape:account-event-publish",
+      "toId": "shape:accounts.events-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 218,
+      "y": 1130,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-publish",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "black",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 37,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "draw",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0OI8f",
+      "typeName": "shape"
+    },
+    {
+      "x": 695,
+      "y": 908,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "amZnf",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 536.62,
+      "y": 697,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:http-history",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.11,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "blue",
+        "labelColor": "blue",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 594.38,
+          "y": -461.1
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "GET history page"
+                }
+              ]
+            }
+          ]
+        },
+        "labelPosition": 0.36,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aLqa8V",
+      "typeName": "shape"
+    },
+    {
+      "x": 14,
+      "y": 28,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:live-update-service-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Routes notifications"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "to connected clients"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:live-update-service",
+      "index": "a3HJE",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 48.145835876464844,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Redis",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:redis",
+      "index": "a5K1r",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messenger-bff-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 141.40625,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "messenger-bff",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messenger-bff",
+      "index": "a2wrn",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-top",
+      "type": "geo",
+      "props": {
+        "w": 56,
+        "h": 17,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "red",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:redis",
+      "index": "a4nB6",
+      "typeName": "shape"
+    },
+    {
+      "x": 565,
+      "y": 752.5,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-event-consume",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "dashed",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 130,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "agoWNt",
+      "typeName": "shape"
+    },
+    {
+      "x": 281,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-end",
+      "type": "geo",
+      "props": {
+        "w": 44,
+        "h": 127,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "orange",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a48Mb",
+      "typeName": "shape"
+    },
+    {
+      "x": 498,
+      "y": 1119,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-subscribe-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Kafka subscription"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0RadE",
+      "typeName": "shape"
+    },
+    {
+      "x": 14,
+      "y": 36,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:account-service-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Owns accounts and profiles"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:account-service",
+      "index": "a3eBU",
+      "typeName": "shape"
+    },
+    {
+      "x": 14,
+      "y": 23,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:message-sender-service-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Validates send requests"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Publishes commands"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-sender-service",
+      "index": "a3U4W",
+      "typeName": "shape"
+    },
+    {
+      "x": 695,
+      "y": 145,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aUidf",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 281,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-end",
+      "type": "geo",
+      "props": {
+        "w": 44,
+        "h": 168,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "orange",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a4b1E",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:tY-k2n3S6nhI7psMzSZ9D",
+      "type": "arrow",
+      "fromId": "shape:http-send",
+      "toId": "shape:message-sender-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:QrNevfIYhUeXHcetDHwsc",
+      "type": "arrow",
+      "fromId": "shape:http-reads",
+      "toId": "shape:messenger-bff-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:90lxZYDtVG-Okph2k2Hnb",
+      "type": "arrow",
+      "fromId": "shape:http-history",
+      "toId": "shape:messenger-bff-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.89,
+          "y": 0
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 195.40625,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "messaging.commands",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a58Vf",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:XWWl5MXcFJH5fSOfyAg0_",
+      "type": "arrow",
+      "fromId": "shape:account-event-publish",
+      "toId": "shape:account-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:NtPYKoh2nIwQ0CtLnvQ8N",
+      "type": "arrow",
+      "fromId": "shape:redis-storage",
+      "toId": "shape:redis-top",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-cap",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 7.04,
+            "y": 13.53
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 0,
+            "y": 61.5
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 7.04,
+            "y": 109.47
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 22,
+            "y": 123
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a3kN6",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:94G_KN7HpsYKVa9C99Sdd",
+      "type": "arrow",
+      "fromId": "shape:message-event-consume",
+      "toId": "shape:messenger-bff-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-bottom",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 92
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 92
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a2Ken",
+      "typeName": "shape"
+    },
+    {
+      "x": 332,
+      "y": 914,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "ayeT6",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 20,
+      "y": 40,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-items",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 249.40625,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ DirectChatCreated"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ MessageAddedToHistory"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a6xtX",
+      "typeName": "shape"
+    },
+    {
+      "x": 266,
+      "y": 1119,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-publish-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Kafka publish"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0PZJf",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:w5jPG-fVZ-wuPFoxAbWwo",
+      "type": "arrow",
+      "fromId": "shape:notification-publish",
+      "toId": "shape:message-collector-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.82
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 70,
+      "y": 20,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:history-store-detail",
+      "type": "text",
+      "props": {
+        "color": "grey",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "History and outbox"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:history-store",
+      "index": "a62zw",
+      "typeName": "shape"
+    },
+    {
+      "x": 1208,
+      "y": 334,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "b04fuQ",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 307,
+      "y": 697,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messenger-bff",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aIxxU",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store-base",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 54.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 8.4,
+            "y": 61
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 28,
+            "y": 63
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 47.6,
+            "y": 61
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:history-store",
+      "index": "a3q9M",
+      "typeName": "shape"
+    },
+    {
+      "x": 36,
+      "y": 1130,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-http",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "blue",
+        "labelColor": "black",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 37,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "draw",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0M33M",
+      "typeName": "shape"
+    },
+    {
+      "x": 433.42,
+      "y": 486,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-storage",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "dotted",
+        "size": "s",
+        "fill": "none",
+        "color": "grey",
+        "labelColor": "grey",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 6.019168090820301,
+          "y": 65
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "asyANG",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:wYfgIrxxt_iTGSD-AwWPk",
+      "type": "arrow",
+      "fromId": "shape:bff-storage",
+      "toId": "shape:chat-list-store-top",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-top",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 70,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:chat-list-store-detail",
+      "type": "text",
+      "props": {
+        "color": "grey",
+        "size": "s",
+        "w": 180.875,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Chat list projection"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Latest previews"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Local account profiles"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a60wX",
+      "typeName": "shape"
+    },
+    {
+      "x": 565,
+      "y": 785.8,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:account-event-consume",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "dashed",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 130,
+          "y": 183.70000000000005
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "amiHVt",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-bottom",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 123
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 123
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a2Fjr",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-cap",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 7.04,
+            "y": 10.12
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 0,
+            "y": 46
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 7.04,
+            "y": 81.88
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 22,
+            "y": 92
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a3GnX",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store-base",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 54.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 8.4,
+            "y": 61
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 28,
+            "y": 63
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 47.6,
+            "y": 61
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a3SsU",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 163,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "accounts.events",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a5WII",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-body",
+      "type": "geo",
+      "parentId": "shape:realtime.notifications",
+      "props": {
+        "w": 325,
+        "h": 168,
+        "geo": "rectangle",
+        "dash": "none",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "index": "Zz9m6",
+      "typeName": "shape"
+    },
+    {
+      "x": 168.29250732421875,
+      "y": 486,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:http-reads",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "blue",
+        "labelColor": "blue",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 138.70749267578125,
+          "y": 266.5
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "GET list / history"
+                }
+              ]
+            }
+          ]
+        },
+        "labelPosition": 0.63,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aIz29X",
+      "typeName": "shape"
+    },
+    {
+      "x": 20,
+      "y": 36,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-items",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 238.6041717529297,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ DirectChatAvailable"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ MessageAvailable"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ DeliveryConfirmed"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ SeenPositionAdvanced"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a6fPI",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:Mn9aberesWejY3mJwTkZQ",
+      "type": "arrow",
+      "fromId": "shape:message-event-publish",
+      "toId": "shape:messaging.events-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-toolbar",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "grey",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 187,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:client",
+      "index": "a2wif",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:zU2NPb6QqAoebaDjEwaLT",
+      "type": "arrow",
+      "fromId": "shape:command-consume",
+      "toId": "shape:message-collector-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.582
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 754,
+      "y": 1130,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-live",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "green",
+        "labelColor": "black",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 37,
+          "y": 0
+        },
+        "arrowheadStart": "arrow",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "draw",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0SQ1n",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:RXjXWRNCNzl6eItwu4JLJ",
+      "type": "arrow",
+      "fromId": "shape:command-publish",
+      "toId": "shape:message-sender-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 9,
+      "y": 52,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:client-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Home page and chat"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a7W9b",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-body",
+      "type": "geo",
+      "parentId": "shape:messaging.events",
+      "props": {
+        "w": 325,
+        "h": 127,
+        "geo": "rectangle",
+        "dash": "none",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "none",
+        "size": "m",
+        "font": "draw",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "index": "ZzGTr",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-top",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 0
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 0
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-sender-service-body",
+      "type": "geo",
+      "props": {
+        "w": 258,
+        "h": 94,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "blue",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-sender-service",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 565,
+      "y": 434,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:notification-consume",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "dashed",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 130,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aaUzhZ",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:account-service-body",
+      "type": "geo",
+      "props": {
+        "w": 285,
+        "h": 95,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "blue",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:account-service",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:N9cn_1eMsDGf5pwszoQNq",
+      "type": "arrow",
+      "fromId": "shape:command-publish",
+      "toId": "shape:messaging.commands-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "meta": {},
+      "id": "binding:dx2nUUt7LLNG1-a6aB7a0",
+      "type": "arrow",
+      "fromId": "shape:bff-storage",
+      "toId": "shape:messenger-bff-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.035,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 91.02083587646484,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Web client",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a6cLE",
+      "typeName": "shape"
+    },
+    {
+      "x": 127.86979675292969,
+      "y": 382,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:http-send",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "blue",
+        "labelColor": "blue",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 179.1302032470703,
+          "y": -191
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "POST message"
+                }
+              ]
+            }
+          ]
+        },
+        "labelPosition": 0.35,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aCqdCV",
+      "typeName": "shape"
+    },
+    {
+      "x": 1085,
+      "y": 1130,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-storage",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "dotted",
+        "size": "s",
+        "fill": "none",
+        "color": "grey",
+        "labelColor": "black",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 37,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "draw",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "b0U5UF",
+      "typeName": "shape"
+    },
+    {
+      "x": 565,
+      "y": 191,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:command-publish",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 130,
+          "y": 0
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aUxTnG",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store-side-l",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 0,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:history-store",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:duonjjAj6JcmogSVn_lOo",
+      "type": "arrow",
+      "fromId": "shape:account-event-consume",
+      "toId": "shape:accounts.events-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 219.73959350585938,
+      "y": 434,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:ws",
+      "type": "arrow",
+      "props": {
+        "kind": "arc",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "green",
+        "labelColor": "green",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 87.26040649414062,
+          "y": 0
+        },
+        "arrowheadStart": "arrow",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "WS",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aFnWBV",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store-side-l",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 0,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 116.90625,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "BFF database",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a51iM",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:VQkGQW9vD_QTdahuyd3qV",
+      "type": "arrow",
+      "fromId": "shape:ws",
+      "toId": "shape:client-window",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 1,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store-top",
+      "type": "geo",
+      "props": {
+        "w": 56,
+        "h": 17,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "violet",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a4K7E",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 160.14584350585938,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Collector database",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:history-store",
+      "index": "a5syU",
+      "typeName": "shape"
+    },
+    {
+      "x": 1131,
+      "y": 120,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-collector-service",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aLUzAV",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:AjIiDujmNzzjLFNc5mHN1",
+      "type": "arrow",
+      "fromId": "shape:http-history",
+      "toId": "shape:message-collector-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.058,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 84,
+      "y": 1119,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-http-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "HTTP"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0NMwf",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:live-update-service-body",
+      "type": "geo",
+      "props": {
+        "w": 258,
+        "h": 104,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "blue",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:live-update-service",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 281,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-end",
+      "type": "geo",
+      "props": {
+        "w": 44,
+        "h": 123,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "orange",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a493X",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store-top",
+      "type": "geo",
+      "props": {
+        "w": 56,
+        "h": 17,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "violet",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:history-store",
+      "index": "a4gln",
+      "typeName": "shape"
+    },
+    {
+      "x": 361.18,
+      "y": 808,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:bff-storage",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "dotted",
+        "size": "s",
+        "fill": "none",
+        "color": "grey",
+        "labelColor": "grey",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0.9250000000000114,
+          "y": 106
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "aysggV",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:client-window",
+      "type": "geo",
+      "props": {
+        "w": 187,
+        "h": 104,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "black",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:client",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 32,
+      "y": 77,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:overview-scope",
+      "type": "text",
+      "props": {
+        "color": "grey",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Stage 1  /  Basic messaging"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "a2z6u",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:Akq0SlBd8W5D46LExU3bG",
+      "type": "arrow",
+      "fromId": "shape:collector-storage",
+      "toId": "shape:history-store-top",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "edge-point",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-collector-service-body",
+      "type": "geo",
+      "props": {
+        "w": 305,
+        "h": 122,
+        "geo": "rectangle",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "blue",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-collector-service",
+      "index": "a1",
+      "typeName": "shape"
+    },
+    {
+      "x": 281,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-end",
+      "type": "geo",
+      "props": {
+        "w": 44,
+        "h": 92,
+        "geo": "ellipse",
+        "dash": "solid",
+        "growY": 0,
+        "url": "",
+        "scale": 1,
+        "flipX": false,
+        "flipY": false,
+        "color": "orange",
+        "labelColor": "black",
+        "fill": "semi",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a4BLz",
+      "typeName": "shape"
+    },
+    {
+      "x": 307,
+      "y": 382,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:live-update-service",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aFElr",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "page:page",
+      "name": "Page 1",
+      "index": "a1",
+      "typeName": "page"
+    },
+    {
+      "gridSize": 10,
+      "name": "",
+      "meta": {
+        "storageUsedPercentage": 1
+      },
+      "id": "document:document",
+      "typeName": "document"
+    },
+    {
+      "x": 802,
+      "y": 1119,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-live-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "WebSocket (proposed)"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0TnhX",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-bottom",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 168
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 168
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a2zAo",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 238.6041717529297,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "realtime.notifications",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:realtime.notifications",
+      "index": "a5yrE",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:history-store-side-r",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 56,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:history-store",
+      "index": "a2u5f",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:fnQQjIEnZfSd89pz_srFO",
+      "type": "arrow",
+      "fromId": "shape:collector-storage",
+      "toId": "shape:message-collector-service-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.192,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:chat-list-store-side-r",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "violet",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 56,
+            "y": 8.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:chat-list-store",
+      "index": "a2sWf",
+      "typeName": "shape"
+    },
+    {
+      "x": 1133,
+      "y": 1119,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:legend-storage-label",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Storage access"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "b0VixX",
+      "typeName": "shape"
+    },
+    {
+      "x": 20,
+      "y": 38,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:accounts.events-items",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 249.40625,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ AccountRegistered"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ AccountProfileUpdated"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:accounts.events",
+      "index": "a6mCf",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-sender-service-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 238.6041717529297,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "message-sender-service",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:message-sender-service",
+      "index": "a2h9z",
+      "typeName": "shape"
+    },
+    {
+      "x": 70,
+      "y": 20,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:redis-detail",
+      "type": "text",
+      "props": {
+        "color": "grey",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Connection registry"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:redis",
+      "index": "a6nPI",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:account-service-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 163,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "account-service",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:account-service",
+      "index": "a249n",
+      "typeName": "shape"
+    },
+    {
+      "x": 1131,
+      "y": 922,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:account-service",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aOXN6",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:redis-base",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "red",
+        "spline": "cubic",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 0,
+            "y": 54.5
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 8.4,
+            "y": 61
+          },
+          "a3": {
+            "id": "a3",
+            "index": "a3",
+            "x": 28,
+            "y": 63
+          },
+          "a4": {
+            "id": "a4",
+            "index": "a4",
+            "x": 47.6,
+            "y": 61
+          },
+          "a5": {
+            "id": "a5",
+            "index": "a5",
+            "x": 56,
+            "y": 54.5
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:redis",
+      "index": "a3KhE",
+      "typeName": "shape"
+    },
+    {
+      "x": 307,
+      "y": 144,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-sender-service",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aCdyj",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 695,
+      "y": 689,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aghCX",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-bottom",
+      "type": "line",
+      "props": {
+        "dash": "solid",
+        "size": "s",
+        "color": "orange",
+        "spline": "line",
+        "points": {
+          "a1": {
+            "id": "a1",
+            "index": "a1",
+            "x": 22,
+            "y": 127
+          },
+          "a2": {
+            "id": "a2",
+            "index": "a2",
+            "x": 303,
+            "y": 127
+          }
+        },
+        "scale": 1
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a2oGM",
+      "typeName": "shape"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.events-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 173.80209350585938,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "messaging.events",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.events",
+      "index": "a51hn",
+      "typeName": "shape"
+    },
+    {
+      "x": 30,
+      "y": 22,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:overview-title",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "xl",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Messenger System Overview"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "page:page",
+      "index": "a1sff",
+      "typeName": "shape"
+    },
+    {
+      "x": 1168.05,
+      "y": 242,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:message-event-publish",
+      "type": "arrow",
+      "props": {
+        "kind": "elbow",
+        "elbowMidPoint": 0.5,
+        "dash": "solid",
+        "size": "s",
+        "fill": "none",
+        "color": "orange",
+        "labelColor": "orange",
+        "bend": 0,
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -166.04999999999995,
+          "y": 510.5
+        },
+        "arrowheadStart": "none",
+        "arrowheadEnd": "arrow",
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph"
+            }
+          ]
+        },
+        "labelPosition": 0.5,
+        "font": "sans",
+        "scale": 1
+      },
+      "parentId": "page:page",
+      "index": "agyiVG",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:hUum79s3XjGIFVLGDyh17",
+      "type": "arrow",
+      "fromId": "shape:http-reads",
+      "toId": "shape:client-window",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0.72,
+          "y": 1
+        },
+        "snap": "edge-point",
+        "terminal": "start"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 695,
+      "y": 350,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:realtime.notifications",
+      "type": "group",
+      "parentId": "page:page",
+      "index": "aaHDX",
+      "props": {},
+      "typeName": "shape"
+    },
+    {
+      "x": 14,
+      "y": 32,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 0.83,
+      "meta": {},
+      "id": "shape:messenger-bff-description",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 8,
+        "font": "sans",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Serves chat list and previews"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "Reads and enriches history"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messenger-bff",
+      "index": "a3yoX",
+      "typeName": "shape"
+    },
+    {
+      "x": 20,
+      "y": 34,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:messaging.commands-items",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 141.40625,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "+ SendMessage"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:messaging.commands",
+      "index": "a6Ysj",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:P8lu2UinvOG-mi2y9r_m6",
+      "type": "arrow",
+      "fromId": "shape:notification-consume",
+      "toId": "shape:realtime.notifications-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    },
+    {
+      "x": 0,
+      "y": -30,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "meta": {},
+      "id": "shape:live-update-service-name",
+      "type": "text",
+      "props": {
+        "color": "black",
+        "size": "s",
+        "w": 206.20834350585938,
+        "font": "mono",
+        "textAlign": "start",
+        "autoSize": true,
+        "scale": 1,
+        "richText": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "type": "text",
+                  "text": "live-update-service",
+                  "marks": [
+                    {
+                      "type": "bold"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "parentId": "shape:live-update-service",
+      "index": "a2Aen",
+      "typeName": "shape"
+    },
+    {
+      "meta": {},
+      "id": "binding:_Av4EVCR3LWW3lW_LzmGV",
+      "type": "arrow",
+      "fromId": "shape:message-event-consume",
+      "toId": "shape:messaging.events-body",
+      "props": {
+        "isPrecise": true,
+        "isExact": true,
+        "normalizedAnchor": {
+          "x": 0,
+          "y": 0.5
+        },
+        "snap": "none",
+        "terminal": "end"
+      },
+      "typeName": "binding"
+    }
+  ]
+}

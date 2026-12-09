@@ -1,16 +1,14 @@
 # Domain contexts
 
-The messenger is the domain. For [Stage 1](../context-and-scope.md#stage-1--basic-messaging), two bounded contexts define which model owns each rule and piece of data.
+Two bounded contexts own the domain data and rules for [Stage 1](../context-and-scope.md#stage-1--basic-messaging).
 
-## Domain ownership
-
-| Bounded context | Owns | Rules |
-| --- | --- | --- |
-| Accounts and Access | Account identity, usernames, profile data, and login state. | Registers and authenticates users. Resolves exact `@username` lookups to account IDs. |
-| Chats and Messaging | Direct chats, group chats, chat participants, messages, and chat history. | Checks who can read, send messages, or add participants. Keeps one direct chat at most per pair of users. Owns both direct chat creation and the first message that creates it. |
+| Bounded context | Owns |
+| --- | --- |
+| Accounts and Access | Account identity, usernames, profile data, and login state. |
+| Chats and Messaging | Direct chats, group chats, chat participation, messages, and chat history. |
 
 ## Context relationship
 
-Chats and Messaging uses account IDs to identify participants. It owns the link between an account and a chat. That link determines which chats appear in the user's list. See the [domain glossary](../domain-glossary.md) for shared terms.
+Accounts and Access resolves usernames to account IDs. Chats and Messaging uses those IDs to identify participants. Chat participation determines which chats appear in a user's chat list. Chats and Messaging checks who can read or send messages and who can add participants. It owns direct chat creation and enforces the rule that a pair of accounts can have at most one direct chat.
 
-See [ADR 0001](../adr/0001-boundaries-for-accounts-and-messaging.md) for the ownership decision and [Component responsibilities](components.md) for the services and the BFF.
+See [ADR 0001](../adr/0001-domain-ownership-boundaries.md) for the proposed ownership boundaries and [Component responsibilities](components.md) for the services that support these contexts. The [domain glossary](../domain-glossary.md) defines shared terms.
