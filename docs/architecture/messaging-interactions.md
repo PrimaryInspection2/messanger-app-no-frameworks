@@ -6,7 +6,7 @@ This page describes the normal messaging flows in [Stage 1](../context-and-scope
 
 <img src="../img/messenger-overview.png" width="820" alt="The browser uses HTTP to reach the sender and BFF and the proposed WebSocket connection to receive live updates. The collector publishes chat list events and live notifications to separate Kafka topics.">
 
-[Open the full-size diagram](../img/messenger-overview.png) · [Download the editable tldraw file](../img/messenger-overview.tldr)
+[Open the full-size diagram](../img/messenger-overview.png)
 
 The BFF database stores the chat list projection, including the latest previews, and local account profiles. Solid orange arrows show Kafka publishers. Dashed orange arrows point from consumers to their subscribed topics. See [Messaging contracts](messaging-contracts.md) for the names, topics, publishers, and consumers of commands, events, and notifications.
 
