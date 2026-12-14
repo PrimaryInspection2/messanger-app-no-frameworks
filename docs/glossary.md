@@ -1,4 +1,4 @@
-# Domain Glossary
+# Glossary
 
 Use these terms in project discussions, requirements, ADRs, diagrams, and code that expresses domain concepts. Add recurring terms once their meaning is agreed.
 
@@ -8,7 +8,6 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | --- | --- |
 | Chat | A conversation in which participants can exchange messages. A chat is either a direct chat or a group chat. |
 | Chat list | The list on the home page where users can see and select their chats and channel subscriptions. |
-| Chat list projection | The local read model used by `messenger-bff` to show a user's chat list. It is built from chat and message updates and the account data needed for display. |
 | Direct chat | A private chat between exactly two participants. Each pair can have at most one direct chat. Both can read and send messages. |
 | Group chat | A named chat with one or more participants. Participants can read and send messages. |
 | Channel | A space for publishing announcements. Channel publishers can publish messages. Channel subscribers can read them. |
@@ -49,19 +48,3 @@ Use these terms in project discussions, requirements, ADRs, diagrams, and code t
 | Idempotency | A delivered message appears once in chat history, even if it is processed or retried more than once. |
 | Chat history | The messages in a chat that its participants can view when they open or return to it. |
 | Start a direct chat | Send the first message to a user. The system creates the direct chat for both participants. |
-
-## Commands, events, and notifications
-
-Use these names in documentation and diagrams. See [Messaging contracts](architecture/messaging-contracts.md) for topics, publishers, and consumers.
-
-| Term | Definition |
-| --- | --- |
-| `SendMessage` | A command to send a text message in a chat or start a direct chat. |
-| `AccountRegistered` | A domain event that a new account was created. |
-| `AccountProfileUpdated` | A domain event that an account's profile data changed. |
-| `DirectChatCreated` | A domain event that a new direct chat was created. |
-| `MessageAddedToHistory` | A domain event that a message was saved in a chat's history. |
-| `DirectChatAvailable` | A live notification that a newly created direct chat is available to the recipient. |
-| `MessageAvailable` | A live notification that a new message is available in an existing chat. |
-| `DeliveryConfirmed` | A live notification that a sent message is available in the recipient's chat history. |
-| `SeenPositionAdvanced` | A live notification that a participant's saved seen position in a direct chat moved forward. |

@@ -1,6 +1,6 @@
 # ADR 0001 — Domain ownership boundaries
 
-**Date:** 2026-12-04 · **Status:** Proposed
+**Date** 2026-12-11 · **Status** Accepted
 
 ## Context
 
@@ -15,10 +15,12 @@ Chats and Messaging uses account IDs from Accounts and Access to identify chat p
 
 ## Alternatives considered
 
-| Alternative | Pros | Cons |
-| --- | --- | --- |
-| **Publish chat list updates through Accounts and Access** | One context supplies both account data and chat list updates. | Copies chat participation into Accounts and Access and adds a step to each update. |
+### Publish chat list updates through Accounts and Access
+
+- **Pros** — One context supplies both account data and chat list updates.
+- **Cons** — Accounts and Access needs a copy of chat participation and a way to keep it current.
+- **Why we passed** — Chat lists use the same participation rules as reading and sending messages. Keeping ownership in Chats and Messaging gives those rules one owner and avoids synchronizing participation data for the account context.
 
 ## Consequences
 
-Chat creation, membership, and message rules stay together. [ADR 0002](0002-messenger-components.md) explains how these boundaries are implemented.
+Chat creation, membership, and message rules stay together. These ownership boundaries guide how we organize the code in the [modular monolith](0002-start-with-a-modular-monolith.md).

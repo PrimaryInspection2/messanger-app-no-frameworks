@@ -33,6 +33,8 @@ The recipient is logged in and is on the home page. When another user sends them
 
 The user selects a direct chat from the chat list. The chat opens with its saved history, and the user can write a reply.
 
+When the user opens a direct chat for the first time, it opens at the first message. If the user has a seen position and there are newer messages, the chat opens at the last seen message. The user can scroll down to read the newer messages.
+
 ## Sending a message
 
 - **Validation.** A text message can contain up to 2048 characters and must contain text other than whitespace. The system rejects an empty message, a message containing only whitespace, or a message longer than 2048 characters.
@@ -43,4 +45,8 @@ The user selects a direct chat from the chat list. The chat opens with its saved
 
 ## Seen in a direct chat
 
-In Stage 1, two check marks mean **Seen**. One seen position records how far the recipient has viewed the chat. The sender's messages through that position count as seen. The exact action that advances the position is open.
+In Stage 1, the sender sees check marks on each message. One check mark means **Delivered**, and two check marks mean **Seen**.
+
+One seen position records how far the recipient has viewed the chat. The sender's messages through that position count as seen.
+
+A message can advance the recipient's seen position when the direct chat is open in a visible browser tab and the message appears in the visible area of the chat. This applies to messages shown from chat history and messages shown after a real-time update.

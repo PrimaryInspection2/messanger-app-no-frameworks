@@ -22,7 +22,7 @@ These assumptions imply approximately 20 million messages per day. The peak rate
 | Durability and recovery | Chat history and accepted messages survive a service restart or a temporary storage outage. Brief interruptions are acceptable. |
 | Logging and observability | The system provides logs and enough visibility for operators to understand its current state and investigate failures. |
 
-Access rules, message order, and behavior for offline recipients are defined in [Context and scope](context-and-scope.md#scope).
+Access rules, message order, and behavior for offline recipients are defined in [Scope](scope.md#scope).
 
 ### Temporary storage outage
 
